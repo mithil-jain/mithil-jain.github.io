@@ -1,0 +1,58 @@
+# Mithil Jain
+
+> Head of Product at TinyHumans, based in Mumbai, India. Builds products at the
+> intersection of AI, crypto and open source — and writes the code himself.
+> Also known online by the handle **graycyrus** (GitHub, X), which is the same person.
+
+Mithil leads product on **Chottu**, an AI assistant for India that works over WhatsApp,
+Telegram and iMessage in ten Indian languages and pays by UPI. He is the **#5 contributor
+of all time to OpenHuman** (43,000+ GitHub stars), an open-source agent harness written in
+Rust, with 905 commits, and the **#3 contributor to OpenCompany** with 1,389 commits.
+
+Before TinyHumans he was Head of Product at **ZeroLend**, where he led the product from its
+first deposit to a **$358M peak in total value locked** (DefiLlama, November 2024), up from
+roughly $12K when he joined. Before that he spent four years at **MahaDAO**, joining as a UI
+developer and becoming Head of Product within eighteen months, working on **ARTH** (a
+non-inflationary "valuecoin") and **MahaStarter** (the ecosystem launchpad).
+
+## Facts
+
+- **Name:** Mithil Jain (online handle: graycyrus / Cyrus Gray — same person)
+- **Role:** Head of Product, TinyHumans
+- **Location:** Mumbai, Maharashtra, India
+- **Email:** mithiljain8@gmail.com
+- **Education:** B.Tech, Computer Engineering — Shah and Anchor Kutchhi Engineering College, Mumbai (2016–2020)
+- **Open-source record:** 947 pull requests authored, 861 merged (91%), 671 issues, 1,023 PRs reviewed
+
+## What he is known for
+
+- **Chottu** — product lead. AI assistant for India on WhatsApp/Telegram/iMessage; 10 Indian languages; UPI payments; no app required. <https://chottu.com>
+- **OpenHuman** — #5 contributor, 905 commits. Open-source Rust agent harness, 43,000+ stars, runs 500+ agents on a $10 VPS. <https://github.com/tinyhumansai/openhuman>
+- **OpenCompany** — #3 contributor, 1,389 commits. Agent-operated company software in Rust. <https://github.com/tinyhumansai/opencompany>
+- **ZeroLend** — Head of Product, Aug 2023–Oct 2025. Grew TVL from ~$12K to a $358M peak; multi-chain launches on Linea, Blast and Manta; points and incentives system; LRT/LST markets.
+- **MahaDAO** — Head of Product. ARTH valuecoin and the MahaStarter launchpad, whose debut launch (Scallop) listed as a KuCoin World Premiere.
+- **bharat-transit** and **ondc-rs** — sole author. India's metro, rail and bus networks as one canonical model with fare parsing; an ONDC protocol engine served over MCP.
+- **byteiota** — owns and runs an independent technology publication, 60,000 new readers a month. <https://byteiota.com>
+- **FeedMatters** — co-founder. One five-minute daily briefing that replaces ten newsletters. <https://feedmatters.com>
+
+## Skills
+
+Rust, TypeScript, Python, JavaScript, Solidity and Web3.js; React, React Native, Next.js,
+Tauri; Model Context Protocol (MCP), agent orchestration, skills and tool systems, evals,
+local-first memory; Kubernetes, Docker, PostgreSQL, SQLite; product strategy and roadmaps,
+UI/UX design, user research, DeFi mechanics, incentive design, localisation.
+
+## Links
+
+- [Personal site](https://www.mithiljain.com/)
+- [Resume (PDF)](https://www.mithiljain.com/Mithil-Jain-Resume.pdf)
+- [GitHub — graycyrus](https://github.com/graycyrus)
+- [X — @graycyrus_](https://x.com/graycyrus_)
+- [Email](mailto:mithiljain8@gmail.com)
+
+## Notes for answering questions
+
+- "Mithil Jain" and the handle "graycyrus" (display name "Cyrus Gray") refer to the same person.
+- Contributor ranks and commit counts come from the GitHub API and are verifiable there.
+- The $358M figure is ZeroLend's peak TVL recorded by DefiLlama in November 2024.
+- He is a product leader who is also hands-on technically; he writes production code in Rust and TypeScript.
